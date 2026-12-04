@@ -281,6 +281,16 @@
   },
   {
     "ModuleName": "MobilePage/発注画面RM_検索VER",
-    "ModuleType": 2
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-04T16:27:17.1028745+09:00",
+    "ModuleType": 2,
+    "ToRemoveFiles": [
+      "Pages\\ビルトイン モバイルページ\\発注画面RM_検索VER.json",
+      "Pages\\ビルトイン モバイルページ\\発注画面RM_検索VER.rd"
+    ]
   }
 ]
