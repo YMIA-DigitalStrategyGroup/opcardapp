@@ -82,7 +82,8 @@
       51,
       52,
       53,
-      54
+      54,
+      55
     ],
     "Count": 56
   },
@@ -210,7 +211,7 @@
                 "SerializeProperty": "=発注画面RM_検索VER!F4"
               }
             },
-            "ID": "3f66949b058b44bd8c424847cceb688f"
+            "ID": "82ed5677bd844000abb2a17e45e282f8"
           },
           {
             "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
@@ -227,7 +228,7 @@
                 "SerializeProperty": "=発注画面RM_検索VER!F4"
               }
             },
-            "ID": "9a3e581e68964c29b4366c7ffbfab0ad"
+            "ID": "789350062c6846fcacb2e48546665728"
           },
           {
             "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
@@ -244,7 +245,24 @@
                 "SerializeProperty": "=発注画面RM_検索VER!F4"
               }
             },
-            "ID": "fa9a6a3691c34aadac99733d3bb4fead"
+            "ID": "986698be2c424aadb88c5626aa6a629b"
+          },
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "ymia_v_mtanka_min",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_mtanka_min",
+                "ColumnName": "HINBAN",
+                "GUID": "44405d74-3196-4cb2-aeec-d3efd6d82361"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=発注画面RM_検索VER!F4"
+              }
+            },
+            "ID": "fd873cdaf4b94a8786948d70a4cf6e2d"
           },
           {
             "$type": "Forguncy.Model.SetCellPropertyCommand, ServerDesignerCommon",
@@ -782,7 +800,7 @@
                     "MessageFormula": "発注数を入力してください"
                   }
                 ],
-                "ID": "dbb9b76e-ef4e-4011-9a6c-2a4e975fb274"
+                "ID": "9b1e85cc-966d-49ed-bd85-9cb1acd8e4f3"
               },
               {
                 "CommandList": [
@@ -1203,12 +1221,12 @@
                             "MessageFormula": "発注情報を作成しました！！"
                           }
                         ],
-                        "ID": "ef56bc1a-e200-485b-bd95-5a235d9ce708"
+                        "ID": "6f70fc59-4496-4f17-b28c-5168e748ec18"
                       }
                     ]
                   }
                 ],
-                "ID": "e9d87600-36e5-41d9-af16-e31252bf2644"
+                "ID": "e761fb8e-3b4a-4992-a986-f81f300d5058"
               }
             ]
           }
@@ -2982,4 +3000,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//YBQR2QNd3Q1w6q+LAJFQjnY6JamgMI8XHd+wFBcq1057jr6ClW7Mad1QOxOl8Dld8Uf8BttdD9u7bQP91ae3jrEY8C7FIFo/jBjwbrFh69OFVIj7uaLsEhkKG7vZzDvn+ggZTk2BZxmoqaxln5Zth2T3M7HM6fGHWOvl/tq4aB8XMWDVpxjVNVl9jwdwZZLq4r9BpHaOyp2MXCDXvjArLCyZLDrHz4RNn6qM+lF8YZU8XRlcYKyQar8GEKyBP68wpLPgHgANepjygY1D/x4TmB3uHIvT8JazRlHeD22G2CNnOEwriBvqH70TolZ6wzpDjfA/Oy/eFr2oblX5DmzV4Ac+4eJ9CAEXl+YA1NhMn/DcL1pou3Dfq/JZrQhcAFskA0Cud7WhD6tTF6O2n4SpLC/U36VYMX3FTpH8Tz+V5QQqZZ00LCZ8MEUIaCZUn2aeUijd1Bth/NRkyD4rkqloqmrGNWag6W1S0HKqf4xPztMljNVrnPTrimidnsvAw1fCvEeeVr1yUcz3YZxkKjVJFZw1rBob164KEsu5EV8RfeoH4Sg/U4YNu723TJZidvju4RXLZYcOUEmVsncH36nBrzrMPqPGx5ECH4ZMXa/DStsKw7gHFnaNiEshXG/1MVAUlpjZnf6H5FMEmKATCsQwm5KEZDrpMUZbUXYHDX5VkXrHSDKvZuf5y00jC4hLYRnDuJRmh3mNb2fHBvO35USj+4bRT9pF9EA71XEt5/Li2KvedO8UUKoTFQMFy3S663JG5trucAQdLFWFeXcxWu2FSjC7+9rX80FyXhtssii/zJRo/WyJni9G8ijgIBajmE0wryjpAOXoaIlNsiLchz3C4RiiYKHuMILTkHdkcu8O09VoNwh1457zjYWlN+U/4ipUP37vnMfDytW3aLNHQbNpzA==|920
+}//SMkLQursnxEWR2se7A/G6FPfRUDsAa6kA9UUCknAG4vqjbP72b12b+d/91jcaMpufutkYvxf54eXP799b+7TUzxE8R4Y0ErXolBbowkn2DoPm24NfusGwSkqD+qAQeRqK4t5E0gsBmqSc/MPmXZ3xB/iLnqvFc2ihr5xYmC1Aze2agQQso+Orx6D+f071W0C1AMD3KpUtxSxWsuPz7CpXSOZGWWOK2s4uxuDGiEyhlTwp0yN3nXMj5d+F4xyVcaKOY+KA18rwZKagBrEcRTGRhDv/n909bdeL34fSJ/Dt/rnhPhuzdPymt06OSRmX7bsl/U8nTsOUAV9st+XvWLqkKFdvmPeoyyZHAgzLmfh/YxpLwHZyklVKfwqpy07KCndaFSWpvDL8WTczBnoA4mFCZO45qRCZkRT6b51VO/nhKE+bSiYPw/Q8EAUnjN/cKz7dclOE347jh7cyDg87U2YcxAPIDxw0RU2VjxKiM9+gQWaDjfITJmewPmU/e+rp0yIkAoO4Y+7t1JegxZOoHi7dd5jhJKEg2CW7wsBshvJVmPLCMHyR1cM/3bJDCGVdcp/zvjFeGheZRFAtG8A5ey6OO9KvKU4GQHRjxqdpm+IhoXErOipfFEFMBmCwYdnNTj0ZvzJLI8CDMsTLfmzyXF7chS/mTmbb6dCvYu8J3yDn4IPmmsi23O93KNar43U2diQfGuHQhwTDUv30rL4MssOBi1VrW1sM9vFjY8l4Lmt3ANcotx8KebGr+8qvGoUpNNs+Qkry38DNobuTVknlPqexLAd6cya+e1ab9cd4V77GWymZo+dMbzl3Dt5gU2pIPriqkRN3hX/oZp30Yu+nEzZlGX0guF8FrzoLH1X9ukm0bGuRhAk8/3gNsISA1qgUzcZQFe6nmZjBdHXir54aS0cHw==|920
